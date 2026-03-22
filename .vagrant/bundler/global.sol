@@ -1,0 +1,1 @@
+{"dependencies":[["vagrant-disksize",["= 0.1.3"]],["vagrant-vmware-desktop",["= 3.0.5"]]],"checksum":"a79effe67c6adc8711f840921469f31e3513d49fcb1a830797f002333cb8f571","vagrant_version":"2.4.9"}
